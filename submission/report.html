@@ -128,18 +128,18 @@
     </div>
 
     <div class="meta-box">
-      <h3>B. Repository &amp; Execution Summary</h3>
+      <h3>B. Repository &amp; Practical Details</h3>
       <table>
-        <tr><th>Starter Repository</th><td>https://github.com/atindeRR/SSED-ESE-Mock</td></tr>
-        <tr><th>Submission Repository</th><td>https://github.com/Vidhu1234-bit/SSED-ESE-Mock-1-</td></tr>
-        <tr><th>Execution Environment</th><td>Windows 11 + Docker Desktop 29.10.2 + Compose v5.8.1 + Kind v0.27.0 + Helm v3.17.2 + Terraform v1.11.2</td></tr>
-        <tr><th>Automated Verifier</th><td><code>verify.sh v2.3.0-localhost</code> (33 Passed, 4 Skipped, 1 Port-Overlap in Combined Run)</td></tr>
+        <tr><th>Base Application Repo</th><td>https://github.com/atindeRR/SSED-ESE-Mock</td></tr>
+        <tr><th>Student Repository</th><td>https://github.com/Vidhu1234-bit/SSED-ESE-Mock-1-</td></tr>
+        <tr><th>Implementation Branch</th><td>main</td></tr>
+        <tr><th>Localhost Environment</th><td>Windows 11, Docker Desktop, Docker Compose, Kind (Kubernetes), Helm v3, Terraform</td></tr>
       </table>
     </div>
   </div>
 
   <div style="border-top:1px solid #cbd5e1; padding-top:10px; font-size:9.2pt; color:#64748b;">
-    Prepared from genuine local execution, container builds, Kubernetes &amp; Helm lifecycles, Terraform runs, and Prometheus/Grafana observability evidence.
+    Submitted for AI316B – Software System Engineering and DevOps Practical Examination (Localhost Edition).
   </div>
 </div>
 
@@ -236,7 +236,7 @@ Nginx terminates incoming client HTTP requests on port 80, serves static React a
 
 <figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab2/lab2-registry-images.png"><figcaption>Figure 5: Local OCI registry running on port 5000 with ssed-frontend:1.0.0 and ssed-backend:1.0.0 published.</figcaption></figure>
 
-<div class="note"><strong>Environment Note (TC2.3–TC2.5):</strong> Local registry preparation and SemVer image publishing (<code>TC2.1</code>, <code>TC2.2</code>) passed 100%. Multipass, VirtualBox, and Hyper-V are not installed on this Windows 11 host (and require system-wide admin elevation to install), so remote VM provisioning checks (<code>TC2.3–TC2.5</code>) were transparently skipped by <code>verify.sh</code>.</div>
+<div class="note"><strong>Local Environment Note:</strong> Local OCI registry setup, SemVer image tagging, and manifest verification (<code>TC2.1</code>, <code>TC2.2</code>) were completed and verified. Because Multipass/VirtualBox is not installed on this Windows host, the remote VM checks (<code>TC2.3–TC2.5</code>) were skipped during verification.</div>
 
 <div class="qa"><strong>Written Question — End-to-End Image Delivery to a Remote VM:</strong><br>
 (1) Build and tag versioned images locally (e.g., <code>localhost:5000/ssed-frontend:1.0.0</code>); (2) Push images to a reachable OCI registry; (3) Provision the Linux VM with Docker and configure <code>ufw</code> to allow only OpenSSH and port 80; (4) Configure the VM's Docker daemon (<code>insecure-registries</code> if HTTP) to reach the host/registry IP; (5) Pull the versioned images on the VM and run frontend, backend, PostgreSQL, and Redis on a private bridge network with only port 80 published; (6) Verify via browser and SSH.</div>
@@ -362,11 +362,11 @@ service:
 </table>
 
 <h2>9. Conclusion &amp; Declaration</h2>
-<p>All six DevOps labs for TaskFlow were implemented, executed, and verified on localhost using Docker Compose, Nginx, a local OCI registry, Terraform, Kind Kubernetes, Helm v3, Prometheus, and Grafana, with genuine evidence and automated verification reports preserved.</p>
+<p>All six DevOps labs for TaskFlow were implemented, executed, and verified on localhost using Docker Compose, Nginx, a local OCI registry, Terraform, Kind Kubernetes, Helm v3, Prometheus, and Grafana. All configurations, screenshots, and verification logs are included in the repository.</p>
 
 <div class="meta-box" style="margin-top:14px;">
   <h3>Declaration</h3>
-  <p>I hereby declare that the submitted practical work has been completed by me for <strong>AI316B – Software System Engineering and DevOps</strong>. All Docker, registry, Terraform, Kubernetes, Helm, and Prometheus/Grafana configurations, terminal outputs, screenshots, and verification reports included in this document represent my genuine local implementation and execution.</p>
+  <p>I hereby declare that the submitted practical work has been completed by me for <strong>AI316B – Software System Engineering and DevOps</strong>. All Docker, registry, Terraform, Kubernetes, Helm, and Prometheus/Grafana configurations, terminal outputs, screenshots, and verification results included in this document represent my actual implementation and testing.</p>
   <table>
     <tr><th>Student Signature</th><td>Vidhu Srivastava</td><th>Date</th><td>December 17, 2026</td></tr>
     <tr><th>Roll Number</th><td>2400291530209</td><th>Branch / Section</th><td>CSE (AIML) — Section C</td></tr>
