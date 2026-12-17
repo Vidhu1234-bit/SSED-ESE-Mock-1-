@@ -128,8 +128,9 @@
     <div class="meta-box">
       <h3>B. Repository &amp; Setup Details</h3>
       <table>
-        <tr><th>Starter Repo</th><td>https://github.com/atindeRR/SSED-ESE-Mock</td></tr>
-        <tr><th>My Submission Repo</th><td>https://github.com/Vidhu1234-bit/SSED-ESE-Mock-1-</td></tr>
+        <tr><th>Starter Repo</th><td><a href="https://github.com/atindeRR/SSED-ESE-Mock" style="color:#1d4ed8; text-decoration:underline;">https://github.com/atindeRR/SSED-ESE-Mock</a></td></tr>
+        <tr><th>My Submission Repo</th><td><a href="https://github.com/Vidhu1234-bit/SSED-ESE-Mock-1-" style="color:#1d4ed8; text-decoration:underline;">https://github.com/Vidhu1234-bit/SSED-ESE-Mock-1-</a></td></tr>
+        <tr><th>GitHub Profile</th><td><a href="https://github.com/Vidhu1234-bit" style="color:#1d4ed8; text-decoration:underline;">https://github.com/Vidhu1234-bit</a></td></tr>
         <tr><th>Branch</th><td>main</td></tr>
         <tr><th>Tools Used</th><td>Windows 11, Docker Desktop, Docker Compose, Kind (Kubernetes), Helm v3, Terraform, Prometheus, Grafana</td></tr>
       </table>
@@ -220,7 +221,7 @@ CMD [&quot;node&quot;, &quot;src/server.js&quot;]</pre>
 
 <figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab1/lab1-compose-services.png"><figcaption>Figure 2: All 4 Docker Compose containers running healthy, nginx -t passing, and /health returning 200 OK.</figcaption></figure>
 <figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab1/lab1-network.png"><figcaption>Figure 3: Custom bridge network inspection and Lab 1 verification passing (9/9).</figcaption></figure>
-<figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab1/lab1-nginx-browser.png"><figcaption>Figure 4: TaskFlow login page loading in the browser via Nginx at http://127.0.0.1:80.</figcaption></figure>
+<figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab1/lab1-nginx-browser.png"><figcaption>Figure 4: TaskFlow login page loading in the browser via Nginx at <a href="http://127.0.0.1:80" style="color:#1d4ed8;">http://127.0.0.1:80</a>.</figcaption></figure>
 
 <div class="qa"><strong>Q1. Why is a user-defined bridge network better than the default bridge network?</strong><br>
 On a user-defined bridge network, Docker gives built-in DNS, so containers can talk using service names like <code>backend:3000</code>, <code>postgres:5432</code>, and <code>redis:6379</code> instead of hardcoding IP addresses. It also keeps our app isolated from unrelated containers.</div>
@@ -307,7 +308,7 @@ Declarative IaC means we write what we want the final setup to look like instead
 <p>In this lab, I created a local Kubernetes cluster using <strong>Kind</strong> (<code>ssed-cluster</code>), loaded the TaskFlow images into it, and applied manifests in <code>./k8s</code> to run 3 frontend replicas behind a NodePort service (<code>30080</code>) along with the backend, Postgres, and Redis.</p>
 <figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab4/lab4-kubernetes-pods.png"><figcaption>Figure 8: Kubernetes Deployments, 3/3 Ready frontend Pods, backend/DB/Redis Pods, and Services.</figcaption></figure>
 <figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab4/lab4-pod-self-healing.png"><figcaption>Figure 9: Lab 4 verification showing Pod self-healing (recreated back to 3 replicas in 9s).</figcaption></figure>
-<figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab4/lab4-browser.png"><figcaption>Figure 10: TaskFlow UI working in the browser via Kubernetes NodePort http://127.0.0.1:30080.</figcaption></figure>
+<figure><img src="file:///C:/Users/ALOK%20YADAV/Desktop/Vidhu/SSED-ESE-Mock/evidence/lab4/lab4-browser.png"><figcaption>Figure 10: TaskFlow UI working in the browser via Kubernetes NodePort <a href="http://127.0.0.1:30080" style="color:#1d4ed8;">http://127.0.0.1:30080</a>.</figcaption></figure>
 
 <div class="qa"><strong>Written Question — Purpose of Kubernetes manifest fields:</strong><br>
 <code>apiVersion</code> tells Kubernetes which API version to use; <code>kind</code> is the resource type (Deployment or Service); <code>metadata</code> gives the name and labels; <code>spec</code> defines the desired configuration; <code>replicas</code> sets how many Pod copies to run (3); <code>selector</code> finds which Pods belong to the Deployment or Service; <code>template</code> is the blueprint for creating each Pod; Service <code>type</code> decides how it is exposed (<code>ClusterIP</code> for internal, <code>NodePort</code> for external); <code>port</code> is the Service port; and <code>targetPort</code> is the container port where traffic is sent.</div>
@@ -360,7 +361,7 @@ service:
 </table>
 
 <h2>9. Conclusion &amp; Declaration</h2>
-<p>I completed all six labs for TaskFlow on localhost using Docker Compose, Nginx, a local registry, Terraform, Kind Kubernetes, Helm v3, Prometheus, and Grafana. Every configuration file, screenshot, and verification report has been tested and saved in the repository.</p>
+<p>I completed all six labs for TaskFlow on localhost using Docker Compose, Nginx, a local registry, Terraform, Kind Kubernetes, Helm v3, Prometheus, and Grafana. Every configuration file, screenshot, and verification report has been tested and saved in <a href="https://github.com/Vidhu1234-bit/SSED-ESE-Mock-1-" style="color:#1d4ed8; text-decoration:underline;">https://github.com/Vidhu1234-bit/SSED-ESE-Mock-1-</a>.</p>
 
 <div class="meta-box" style="margin-top:14px;">
   <h3>Declaration</h3>
